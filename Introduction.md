@@ -6,7 +6,7 @@ When you are embedding a browser (or anything involving web technologies) in Min
 ## Starting out
 Suppose you made a screen class like this:
 ```java
-public class DemoScreen extends Screen:
+public class DemoScreen extends Screen {
     public DemoScreen(Component title) {
         super(title);
     }
