@@ -21,7 +21,7 @@ And you want to embed a browser in there. To do that:
 
 You first need to get an instance of a browser. You can do that by calling `getBrowser()`
 ```java
-this.browser = Slicef.getBrowser("google.com", 300, 300);
+this.browser = Slicef.getBrowser("google.com");
 ```
 Note that you should initiate the browser instance in constructor, and keep it for your screen instance's lifetime. (Unless you are allowing user to close and open new browser instances)
 
@@ -35,7 +35,7 @@ Finally, in `init` method, you resize the widget to size of your choice.
 ```java
 this.widget.resize(width, height)
 ```
-You can always resize the browser, but note that resizing the browser is a very expensive task, and it shouldn't be called often.
+You can always resize the browser, but note that resizing the browser is a very expensive task, and it shouldn't be called often so often.
 
 ## Getting various browser information
 
