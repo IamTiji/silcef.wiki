@@ -70,9 +70,11 @@ after the handler returned. To resolve the request, call: `permissionRequest.res
 
 `PermissionRequest` class has helper methods to get pre-formatted strings. 
 
-When `google.com` requests geolocation permission, they are as following:
+For example, when `google.com` requests geolocation permission, they are as following:
 
-`getAsSingularSentence()`: "google.com wants to know your location"
-`getRequestHeading()`: "google.com wants to:"
-`getRequestingPermissionTexts()`: ["Access your location"]
-`getOrigin()`: "google.com"
+|Method|Returned string|
+|-|-|
+|`getAsSingularSentence()`|"google.com wants to know your location"|
+|`getRequestHeading()`|"google.com wants to:"|
+|`getRequestingPermissionTexts()`|["Access your location"]|
+|`getOrigin()`|"google.com"|
